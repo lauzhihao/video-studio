@@ -1,0 +1,17 @@
+{
+  "schema": "video-studio.x-distribution.v1",
+  "target": {
+    "platform": "x",
+    "handle": "@your_x_handle",
+    "url": "https://x.com/your_x_handle",
+    "donut_profile": "channel-a"
+  },
+  "source_profiles": [
+    "channel-a.json"
+  ],
+  "article": {
+    "kind": "x-article",
+    "draft_service": "kaitox",
+    "command": "kaitox x push"
+  }
+}

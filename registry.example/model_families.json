@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "2.1",
+  "description": "Verified active LLM family tiers grounded in vendor CLI, UI truth, and Jev capability evaluations",
+  "providers": {
+    "claude": {
+      "name": "Anthropic Claude",
+      "aliases": ["anthropic", "claude_code"],
+      "default_fallback_tier": "tier_standard",
+      "tiers": {
+        "tier_lite": {
+          "model": "haiku-4.5",
+          "alias": "haiku",
+          "description": "Fast / low cost: file reading, ripgrep searches, single-file inspection, text formatting",
+          "cost_relative": 0.05
+        },
+        "tier_standard": {
+          "model": "sonnet-5",
+          "alias": "sonnet",
+          "description": "Balanced / production: multi-paragraph script drafting, standard Python helper writing, multi-step execution",
+          "cost_relative": 0.5
+        },
+        "tier_reasoning": {
+          "model": "fable-5.1",
+          "alias": "fable",
+          "extreme_model": "opus-5.5",
+          "description": "Flagship / deep reasoning: multi-file architecture refactoring, concurrency protocols, subtle bug diagnosis",
+          "cost_relative": 1.0
+        }
+      }
+    },
+    "codex": {
+      "name": "OpenAI / Codex",
+      "aliases": ["openai", "codex_cli"],
+      "default_fallback_tier": "tier_standard",
+      "tiers": {
+        "tier_lite": {
+          "model": "gpt-6-luna",
+          "alias": "luna",
+          "description": "Fast / low cost: token inspection, AST queries, grep, simple string formatting",
+          "cost_relative": 0.05
+        },
+        "tier_standard": {
+          "model": "gpt-6-sol",
+          "alias": "sol",
+          "description": "Balanced / production: standard feature implementation, API integrations, document synthesis",
+          "cost_relative": 0.5
+        },
+        "tier_reasoning": {
+          "model": "gpt-6-astra",
+          "alias": "astra",
+          "description": "Flagship / deep reasoning: multi-step algorithmic proofs, complex distributed systems engineering",
+          "cost_relative": 1.0
+        }
+      }
+    },
+    "gemini": {
+      "name": "Google / AGY",
+      "aliases": ["google", "sagy", "agy", "antigravity"],
+      "default_fallback_tier": "tier_standard",
+      "tiers": {
+        "tier_lite": {
+          "model": "gemini-3.8-flash-low",
+          "alias": "flash_low",
+          "description": "Fast / low cost: research lookup, file reading, quick search, status validation",
+          "cost_relative": 0.1
+        },
+        "tier_standard": {
+          "model": "gemini-3.8-flash-medium",
+          "alias": "flash_med",
+          "description": "Balanced / production: video scripting, multi-tool coordination, standard production logic",
+          "cost_relative": 0.5
+        },
+        "tier_reasoning": {
+          "model": "gemini-3.8-flash-high",
+          "alias": "flash_high",
+          "description": "Flagship / deep reasoning: high-effort reasoning, complex logic proofs, multi-file refactoring, deep architecture",
+          "cost_relative": 1.0
+        }
+      }
+    }
+  }
+}

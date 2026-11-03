@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Example launchd job for tools/auto_producer.py (macOS).
+  Replace __HOME__ with your home directory and __REPO__ with this repo's absolute path,
+  then:  cp this-file ~/Library/LaunchAgents/com.video-studio.auto-producer.plist
+         launchctl load ~/Library/LaunchAgents/com.video-studio.auto-producer.plist
+  WARNING: the "approval-mode unattended" argument lets an AI agent act without per-step approval.
+  Read tools/auto_producer.py first and only enable it if you accept that.
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.video-studio.auto-producer</string>
+    <key>WorkingDirectory</key>
+    <string>__HOME__</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/python3</string>
+        <string>__REPO__/tools/auto_producer.py</string>
+        <string>--approval-mode</string>
+        <string>unattended</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <!-- every 6 hours -->
+    <key>StartInterval</key>
+    <integer>21600</integer>
+    <key>StandardOutPath</key>
+    <string>__REPO__/logs/launchd_stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>__REPO__/logs/launchd_stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>__HOME__/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>HOME</key>
+        <string>__HOME__</string>
+        <key>LANG</key>
+        <string>en_US.UTF-8</string>
+        <key>VS_ACCOUNT</key>
+        <string>channel-a</string>
+        <!-- Optional egress proxy:
+        <key>VS_PROXY_URL</key>
+        <string>http://127.0.0.1:PORT</string>
+        -->
+        <!-- Secrets must be supplied by your environment, never committed here. -->
+    </dict>
+</dict>
+</plist>

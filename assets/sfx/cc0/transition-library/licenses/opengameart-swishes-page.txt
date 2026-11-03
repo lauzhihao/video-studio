@@ -1,0 +1,146 @@
+Skip to main content
+OpenID
+ 
+Username or e-mail
+ 
+Password
+ 
+ 
+Register
+Home Browse Submit Art Collect Forums FAQ Leaderboards ❤ Donate
+Swishes Sound Pack
+Author: 
+artisticdude
+Wednesday, January 5, 2011 - 18:15
+Art Type: 
+Sound Effect
+Tags: 
+attackswingweaponswordstaffarrowwhooshSwishActionRPGStrategyFantasyHistoricalWarfareBattle
+License(s): 
+CC0
+Collections: 
+3D Quake Mod
+AncientBeast
+A_Game_Credits
+Block Attack Pixelated theme
+CC0
+CC0 Sound Effects
+Dungeon Crawler Effects
+feb game
+Free Sounds
+Game
+game music
+Games Programming Assignment
+Godot Wild Jam #73
+Good CC0 Sound Effects
+HackforPlay-Sound
+Legend of Rathnor Parts
+Library of Game Sounds
+macis
+Music and soundfx for a 3d action rpg
+MySFX
+OpenMW showcase possibilities
+Palette scramble sprites
+Possible SoundFX
+Potential HTML5 RPG Assets
+railgun CC0 SFX Weapons
+RPG Sound Archive - Attack, Movement, Hits
+RPG::Audio::SFX
+SFX
+SFX - ok for commercial use
+sfx-normal
+Sound Effects
+Sound FX
+sound fx
+Sound-Music
+sounds
+sounds & music
+Spring 2020 Jam Assets
+Tower Defense Sound
+Weapons & Fighting Sounds
+xm2
+zf2 - art used
+Zombie Tower Defense RPG
+Favorites: 
+81
+Preview: 
+
+13 'swish' sound effects (4 lighter ones and 9 heavier ones) in the .wav format, created for the FOSS RPG Summoning Wars.
+
+File(s): 
+ swishes.zip 385.2 Kb [12452 download(s)]
+Log in or register to post comments
+Comments
+qubodup
+joined 17 years 6 months ago
+01/06/2011 - 04:57
+
+Nice! How did you make it?
+
+Log in or register to post comments
+artisticdude
+joined 16 years 8 months ago
+01/12/2011 - 07:46
+
+Thanks! I made them using my standard equipment (a.k.a. my camcorder on the 'voice recording' setting), a clothes hanger, and several sticks of wood of various shapes and lengths. Then I just edited them into shape in Logic Express.
+
+Thing is, you have to swing the object (wood, hanger, whatever), at the right angle, or else all you'll get is that 'krrr' sound of wind hitting the microphone, even if you have a wind noise control option on your equipment (like I do). Generally I find it's best to swing the object at a 90 degree angle to the recording equipment, but it really depends on the equipment you use.
+
+Here's a diagram of what I mean. My camcorder has a flip-out screen that has the microphone on the back. I'll lay the camera on it's side and swing the object above the screen, like so:
+
+--->--->swing object --->--->
+
+O
+O
+#
+# <-- microphone
+#
+O
+O
+XXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXX <--camcorder body
+XXXXXXXXXXXXXXXXX
+
+Hope that helps! =)
+
+Log in or register to post comments
+shredlikebob
+joined 14 years 1 month ago
+08/08/2012 - 06:31
+
+swishy swishy
+
+Log in or register to post comments
+TomCoenen
+joined 9 years 11 months ago
+10/16/2016 - 23:44
+
+Great sound effects, I used them in WorldGrower and I credited you for these sound effects.
+
+Log in or register to post comments
+darklighter_designs
+joined 9 years 4 months ago
+02/16/2020 - 23:24
+
+I used some of your assets in my free Tower Defense game:
+
+https://www.construct.net/en/free-online-games/tinytd-0-2-2-alpha-9916/play
+
+ 
+
+Thanks!
+
+Log in or register to post comments
+Cole Hilscher
+joined 6 years 7 months ago
+05/05/2020 - 18:23
+
+Thank you for making these sounds! I used Swish_2 as the punching sound in one of my games. If you are interested, you can check it out on the App Store or Google Play.
+
+https://apps.apple.com/us/app/sock-n-roll/id1509988682
+
+https://play.google.com/store/apps/details?id=com.ColeHilscher.SocknRoll
+
+Thanks!
+
+Log in or register to post comments

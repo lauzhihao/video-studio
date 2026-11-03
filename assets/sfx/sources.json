@@ -1,0 +1,17 @@
+{
+  "schema": "studio.sfx_sources.v1",
+  "sounds": {
+    "ding": {
+      "file": "assets/sfx/cc0/ding_kongkuang.mp3",
+      "sha256": "7046a237976e75d386ca860087ab40664d05a6e48c5a673f52a1eb02f381bfd0",
+      "source_url": "",
+      "license": "operator-original",
+      "author": "operator",
+      "duration_sec": 5.045,
+      "momentary_max_lufs": -17.2,
+      "gain_db": -9.1,
+      "lead_sec": 0.0,
+      "registered_at": "2026-09-16T09:44:09+08:00"
+    }
+  }
+}

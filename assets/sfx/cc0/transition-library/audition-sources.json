@@ -1,0 +1,54 @@
+{
+  "schema": "studio.sfx_sources.v1",
+  "status": "audition-only; disabled for production by operator",
+  "sounds": {
+    "whoosh": {
+      "file": "assets/sfx/cc0/transition-library/swishes/swishes/swish-9.wav",
+      "sha256": "123883f006ce55feecbff11eea5f87c4493df4399989983037144570a23723c1",
+      "source_url": "https://opengameart.org/content/swishes-sound-pack",
+      "license": "CC0-1.0",
+      "author": "artisticdude",
+      "duration_sec": 0.2,
+      "momentary_max_lufs": -16.1,
+      "gain_db": -13.2,
+      "lead_sec": 0.075,
+      "registered_at": "2026-09-24T11:46:44+08:00"
+    },
+    "pop": {
+      "file": "assets/sfx/cc0/transition-library/kenney-interface/Audio/maximize_003.ogg",
+      "sha256": "df16f25d45189f5d44d6a482ab20d5067350ca8525a9affa1f8ce599e31a20a5",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0-1.0",
+      "author": "Kenney",
+      "duration_sec": 0.215,
+      "momentary_max_lufs": -19.9,
+      "gain_db": -10.4,
+      "lead_sec": 0.21,
+      "registered_at": "2026-09-24T11:46:44+08:00"
+    },
+    "snap": {
+      "file": "assets/sfx/cc0/transition-library/kenney-interface/Audio/click_001.ogg",
+      "sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0-1.0",
+      "author": "Kenney",
+      "duration_sec": 0.1,
+      "momentary_max_lufs": -31.9,
+      "gain_db": 2.6,
+      "lead_sec": 0.0,
+      "registered_at": "2026-09-24T11:46:44+08:00"
+    },
+    "drop": {
+      "file": "assets/sfx/cc0/transition-library/kenney-interface/Audio/drop_004.ogg",
+      "sha256": "10738707f9300f9b963ceba46d5da2ed4a221faf7d39484a643c2d3bc151c5f2",
+      "source_url": "https://kenney.nl/assets/interface-sounds",
+      "license": "CC0-1.0",
+      "author": "Kenney",
+      "duration_sec": 0.285,
+      "momentary_max_lufs": -19.7,
+      "gain_db": -7.6,
+      "lead_sec": 0.0,
+      "registered_at": "2026-09-24T11:46:44+08:00"
+    }
+  }
+}

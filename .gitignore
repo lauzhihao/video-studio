@@ -1,0 +1,68 @@
+# --- secrets / credentials ---
+.env
+.env.*
+!.env.example
+credentials/
+**/credentials/
+*.pem
+*.key
+*.p12
+client_secret*.json
+*service_account*.json
+*cookies*
+*.har
+.ssh/
+
+# --- browser profiles (cookies, logins) ---
+.chrome-profile*/
+**/.chrome-profile*/
+DonutBrowser/
+
+# --- private runtime data (use registry.example/ as the template) ---
+/registry/*
+!/registry/.gitkeep
+/projects/
+/logs/
+/experiments/
+/references/
+/assets/channels/
+/assets/bgm/
+/deploy/*.plist
+!/deploy/*.example
+*.local.json
+.claude/settings.local.json
+
+# --- generated harness mirrors (reference/sync-skill.sh) ---
+/.agents/
+/.codex/
+/.gemini/
+
+# --- media / models / binaries ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+*.onnx
+tools/realesrgan/
+tools/waifu2x-ncnn-vulkan-*/
+
+# --- caches / OS / build ---
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+.sync-skill.*/
