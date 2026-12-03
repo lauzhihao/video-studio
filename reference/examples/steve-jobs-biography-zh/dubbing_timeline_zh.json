@@ -1,0 +1,630 @@
+{
+  "project": "steve-jobs-biography-zh",
+  "route": "A_post_dubbing",
+  "source_video": "../steve-jobs-biography-en/steve_jobs_biography_en_1080p_youtube.mp4",
+  "source_srt": "../steve-jobs-biography-en/steve_jobs_biography_en.srt",
+  "source_segments_json": "../steve-jobs-biography-en/segments_en.json",
+  "total_duration_s": 177.5,
+  "fps": 30,
+  "voice_bank_dir": "../../classic-dubbing-zh",
+  "voice_cast": {
+    "jobs_boy": {
+      "voice_ref": "zh_dub_01_child.wav",
+      "label": "10岁史蒂夫·乔布斯（上译童年经典）",
+      "segments": ["C01"],
+      "direction": "清亮、天真、带着孩子的率真反问。"
+    },
+    "woz": {
+      "voice_ref": "zh_th_young_support.wav",
+      "label": "青年史蒂夫·沃兹尼亚克（上译青年配角）",
+      "segments": ["C02"],
+      "direction": "戏剧化译制青年腔，带技术极客的质疑与急切。"
+    },
+    "mac_engineer": {
+      "voice_ref": "zh_th_young_support.wav",
+      "label": "1984 麦金塔工程师",
+      "segments": ["C03"],
+      "direction": "熬夜疲惫中的激动抗议，重音鲜明。"
+    },
+    "jobs_young": {
+      "voice_ref": "zh_th_jobs_young.wav",
+      "label": "青年史蒂夫·乔布斯（21–29岁 · 上译青春正剧男主）",
+      "segments": ["C02", "C03"],
+      "direction": "乔榛经典青春激情声线，锐利笃定、字句铿锵。"
+    },
+    "colleague": {
+      "voice_ref": "zh_th_jobs_young.wav",
+      "label": "2009–2011 关切的同事",
+      "segments": ["C08"],
+      "direction": "门口放低嗓音、温和而心疼地劝慰。"
+    },
+    "investor": {
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "label": "1990s 投资人（CCTV-6 译制男声）",
+      "segments": ["C05"],
+      "direction": "商业冷静施压与紧迫警告。"
+    },
+    "apple_vp": {
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "label": "1997 苹果副总裁",
+      "segments": ["C06"],
+      "direction": "危机迫近下的焦急汇报。"
+    },
+    "telecom_exec": {
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "label": "2007 电信竞争高管",
+      "segments": ["C07"],
+      "direction": "不屑嘲讽的经典译制反派腔。"
+    },
+    "mourner_female": {
+      "voice_ref": "zh_dub_06_mid_female.wav",
+      "label": "2011 雨中女哀悼者（CCTV-6 正剧译制女声）",
+      "segments": ["C09"],
+      "direction": "棚录高清正剧女声，克制动容、真挚致敬。"
+    },
+    "store_buyer": {
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "label": "1976 电脑店买家",
+      "segments": ["C02"],
+      "direction": "干脆豪爽、拍板成交。"
+    },
+    "rival_exec": {
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "label": "1984 竞争对手高管",
+      "segments": ["C03"],
+      "direction": "观众席暗处低声叹服。"
+    },
+    "board_exec": {
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "label": "1985 苹果董事会高管",
+      "segments": ["C04"],
+      "direction": "冷峻权威、公事公办的宣判。"
+    },
+    "jobs_mature": {
+      "voice_ref": "zh_th_jobs_charisma.wav",
+      "label": "中晚年史蒂夫·乔布斯（42–55岁 · 上译巅峰正剧大男主）",
+      "segments": ["C06", "C07", "C08"],
+      "direction": "乔榛巅峰权威与贵族气质兼具的经典上译男主腔，C06果决、C07舞台发光、C08沉静通透。"
+    },
+    "paul_jobs": {
+      "voice_ref": "zh_dub_07_elder_male.wav",
+      "label": "养父 保罗·乔布斯（CCTV-6 慈祥长辈）",
+      "segments": ["C01"],
+      "direction": "敦厚温暖、有分量的经典译制片父亲叮嘱。"
+    },
+    "tim_cook": {
+      "voice_ref": "zh_dub_07_elder_male.wav",
+      "label": "继任者 蒂姆·库克",
+      "segments": ["C10"],
+      "direction": "沉稳诚挚、怀着敬意与使命感。"
+    },
+    "narrator": {
+      "voice_ref": "zh_dub_09_narrator.wav",
+      "label": "全片纪录片旁白（经典译制男中音）",
+      "segments": ["C04", "C05", "C09", "C10"],
+      "direction": "字正腔圆、从容稳重、极具经典译制纪录片厚度。"
+    }
+  },
+  "cues": [
+    {
+      "id": "L01",
+      "segment": "C01",
+      "start_s": 0.267,
+      "end_s": 3.8,
+      "duration_s": 3.533,
+      "speaker_zh": "保罗·乔布斯",
+      "role_id": "paul_jobs",
+      "voice_ref": "zh_dub_07_elder_male.wav",
+      "en_text": "Steve, make the back of the fence look just as good as the front.",
+      "zh_text": "史蒂夫，栅栏的背面，也要修得和正面一样漂亮。",
+      "sub_parts": [
+        {"start_s": 0.267, "end_s": 3.8, "text": "史蒂夫，栅栏的背面，也要修得和正面一样漂亮。"}
+      ],
+      "emotion_note": "温暖慈祥、经典的译制片父亲叮嘱腔。",
+      "char_count": 20,
+      "chars_per_sec": 5.66
+    },
+    {
+      "id": "L02",
+      "segment": "C01",
+      "start_s": 4.267,
+      "end_s": 6.567,
+      "duration_s": 2.3,
+      "speaker_zh": "10岁史蒂夫",
+      "role_id": "jobs_boy",
+      "voice_ref": "zh_dub_01_child.wav",
+      "en_text": "But nobody's ever going to see the back.",
+      "zh_text": "可根本没人会看到背面啊。",
+      "sub_parts": [
+        {"start_s": 4.267, "end_s": 6.567, "text": "可根本没人会看到背面啊。"}
+      ],
+      "emotion_note": "阳光下眯起眼，天真率直反问。",
+      "char_count": 11,
+      "chars_per_sec": 4.78
+    },
+    {
+      "id": "L03",
+      "segment": "C01",
+      "start_s": 7.067,
+      "end_s": 11.1,
+      "duration_s": 4.033,
+      "speaker_zh": "保罗·乔布斯",
+      "role_id": "paul_jobs",
+      "voice_ref": "zh_dub_07_elder_male.wav",
+      "en_text": "You will know. A true craftsman never hides sloppy work.",
+      "zh_text": "你会知道。真正的工匠，绝不敷衍暗处。",
+      "sub_parts": [
+        {"start_s": 7.067, "end_s": 7.933, "text": "你会知道。"},
+        {"start_s": 8.933, "end_s": 11.1, "text": "真正的工匠，绝不敷衍暗处。"}
+      ],
+      "emotion_note": "前半句笃定轻落，停顿一秒后沉稳落锤。",
+      "char_count": 15,
+      "chars_per_sec": 3.72
+    },
+    {
+      "id": "L04",
+      "segment": "C02",
+      "start_s": 12.2,
+      "end_s": 16.767,
+      "duration_s": 4.567,
+      "speaker_zh": "史蒂夫·沃兹尼亚克",
+      "role_id": "woz",
+      "voice_ref": "zh_th_young_support.wav",
+      "en_text": "Steve, hobbyists solder kits. Nobody buys a finished computer out of a garage.",
+      "zh_text": "史蒂夫，发烧友只自己焊套件。没人会买车库里造的成品电脑。",
+      "sub_parts": [
+        {"start_s": 12.2, "end_s": 13.833, "text": "史蒂夫，发烧友只自己焊套件。"},
+        {"start_s": 14.433, "end_s": 16.767, "text": "没人会买车库里造的成品电脑。"}
+      ],
+      "emotion_note": "戏剧化青年译制腔，带着实操极客的怀疑。",
+      "char_count": 26,
+      "chars_per_sec": 5.69
+    },
+    {
+      "id": "L05",
+      "segment": "C02",
+      "start_s": 17.6,
+      "end_s": 23.233,
+      "duration_s": 5.633,
+      "speaker_zh": "21岁乔布斯",
+      "role_id": "jobs_young",
+      "voice_ref": "zh_th_jobs_young.wav",
+      "en_text": "I sold my van. You sold your calculator. People don't know what they want until you show them.",
+      "zh_text": "我卖了面包车，你卖了计算器。不摆在眼前，人们永远不知道自己想要什么！",
+      "sub_parts": [
+        {"start_s": 17.6, "end_s": 18.967, "text": "我卖了面包车，"},
+        {"start_s": 19.567, "end_s": 20.667, "text": "你卖了计算器。"},
+        {"start_s": 21.0, "end_s": 23.233, "text": "不摆在眼前，人们永远不知道自己想要什么！"}
+      ],
+      "emotion_note": "上译青年男主激昂节奏，句末铿锵有力。",
+      "char_count": 30,
+      "chars_per_sec": 5.33
+    },
+    {
+      "id": "L06",
+      "segment": "C02",
+      "start_s": 24.6,
+      "end_s": 27.0,
+      "duration_s": 2.4,
+      "speaker_zh": "电脑店买家",
+      "role_id": "store_buyer",
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "en_text": "Make it 50 units. Cash on delivery.",
+      "zh_text": "给我来五十台！货到付现！",
+      "sub_parts": [
+        {"start_s": 24.6, "end_s": 25.667, "text": "给我来五十台！"},
+        {"start_s": 26.267, "end_s": 27.0, "text": "货到付现！"}
+      ],
+      "emotion_note": "惊喜干脆、豪爽成交。",
+      "char_count": 10,
+      "chars_per_sec": 4.17
+    },
+    {
+      "id": "L07",
+      "segment": "C03",
+      "start_s": 27.634,
+      "end_s": 31.3,
+      "duration_s": 3.666,
+      "speaker_zh": "麦金塔工程师",
+      "role_id": "mac_engineer",
+      "voice_ref": "zh_th_young_support.wav",
+      "en_text": "Steve, the case is sealed shut! Nobody will ever see the inside!",
+      "zh_text": "史蒂夫，机箱是封死的！根本没人会看见里面！",
+      "sub_parts": [
+        {"start_s": 27.634, "end_s": 29.3, "text": "史蒂夫，机箱是封死的！"},
+        {"start_s": 29.734, "end_s": 31.3, "text": "根本没人会看见里面！"}
+      ],
+      "emotion_note": "情绪激动的译制片工程师质问。",
+      "char_count": 18,
+      "chars_per_sec": 4.91
+    },
+    {
+      "id": "L08",
+      "segment": "C03",
+      "start_s": 32.3,
+      "end_s": 37.667,
+      "duration_s": 5.367,
+      "speaker_zh": "29岁乔布斯",
+      "role_id": "jobs_young",
+      "voice_ref": "zh_th_jobs_young.wav",
+      "en_text": "A great carpenter doesn't use lousy wood for the back of the cabinet. Make it insanely great.",
+      "zh_text": "出色的木匠，绝不用劣质木料做柜子的背面。我们要做到极致非凡！",
+      "sub_parts": [
+        {"start_s": 32.3, "end_s": 35.634, "text": "出色的木匠，绝不用劣质木料做柜子的背面。"},
+        {"start_s": 36.1, "end_s": 37.667, "text": "我们要做到极致非凡！"}
+      ],
+      "emotion_note": "经典译制腔定语拉满，“极致非凡”掷地有声。",
+      "char_count": 27,
+      "chars_per_sec": 5.03
+    },
+    {
+      "id": "L09",
+      "segment": "C03",
+      "start_s": 40.434,
+      "end_s": 42.134,
+      "duration_s": 1.7,
+      "speaker_zh": "竞争对手高管",
+      "role_id": "rival_exec",
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "en_text": "They actually changed the rules.",
+      "zh_text": "他们真的改写了规则。",
+      "sub_parts": [
+        {"start_s": 40.434, "end_s": 42.134, "text": "他们真的改写了规则。"}
+      ],
+      "emotion_note": "暗处低沉叹服。",
+      "char_count": 9,
+      "chars_per_sec": 5.29
+    },
+    {
+      "id": "L10",
+      "segment": "C04",
+      "start_s": 44.0,
+      "end_s": 47.8,
+      "duration_s": 3.8,
+      "speaker_zh": "董事会高管",
+      "role_id": "board_exec",
+      "voice_ref": "zh_dub_05_mid_male_drama.wav",
+      "en_text": "Steve, the board has voted. You're out of the Macintosh division.",
+      "zh_text": "史蒂夫，董事会已经表决。麦金塔部门，你出局了。",
+      "sub_parts": [
+        {"start_s": 44.0, "end_s": 45.333, "text": "史蒂夫，董事会已经表决。"},
+        {"start_s": 46.133, "end_s": 47.8, "text": "麦金塔部门，你出局了。"}
+      ],
+      "emotion_note": "冷峻权威、不带温度的宣判。",
+      "char_count": 19,
+      "chars_per_sec": 5.0
+    },
+    {
+      "id": "L11",
+      "segment": "C04",
+      "start_s": 50.9,
+      "end_s": 57.9,
+      "duration_s": 7.0,
+      "speaker_zh": "旁白",
+      "role_id": "narrator",
+      "voice_ref": "zh_dub_09_narrator.wav",
+      "en_text": "At 30, he was forced out of the company he started in a garage. Publicly humiliated, he could have vanished forever.",
+      "zh_text": "三十岁那年，他被自己亲手创立的公司扫地出门。当众蒙羞，他本可以就此销声匿迹。",
+      "sub_parts": [
+        {"start_s": 50.9, "end_s": 54.366, "text": "三十岁那年，他被自己亲手创立的公司扫地出门。"},
+        {"start_s": 55.4, "end_s": 57.9, "text": "当众蒙羞，他本可以就此销声匿迹。"}
+      ],
+      "emotion_note": "低沉悲凉的经典译制纪录片男中音。",
+      "char_count": 34,
+      "chars_per_sec": 4.86
+    },
+    {
+      "id": "L12",
+      "segment": "C05",
+      "start_s": 58.567,
+      "end_s": 62.367,
+      "duration_s": 3.8,
+      "speaker_zh": "投资人",
+      "role_id": "investor",
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "en_text": "Steve, Pixar is bleeding millions. Walk away before it ruins you.",
+      "zh_text": "史蒂夫，皮克斯正在巨额亏损！快抽身吧，别让它毁了你！",
+      "sub_parts": [
+        {"start_s": 58.567, "end_s": 60.367, "text": "史蒂夫，皮克斯正在巨额亏损！"},
+        {"start_s": 60.834, "end_s": 62.367, "text": "快抽身吧，别让它毁了你！"}
+      ],
+      "emotion_note": "紧迫施压、经典译制腔劝退。",
+      "char_count": 23,
+      "chars_per_sec": 6.05
+    },
+    {
+      "id": "L13",
+      "segment": "C05",
+      "start_s": 64.0,
+      "end_s": 73.367,
+      "duration_s": 9.367,
+      "speaker_zh": "旁白",
+      "role_id": "narrator",
+      "voice_ref": "zh_dub_09_narrator.wav",
+      "en_text": "Getting fired was the hardest blow of his life. Yet it gave him back the lightness of being a beginner again — building Pixar, and forging the software that would save Apple.",
+      "zh_text": "被解雇，成了他一生最沉重的打击。却也让他重拾了初学者的轻盈。缔造了皮克斯，更锻造出拯救苹果的系统。",
+      "sub_parts": [
+        {"start_s": 64.0, "end_s": 66.3, "text": "被解雇，成了他一生最沉重的打击。"},
+        {"start_s": 66.634, "end_s": 69.234, "text": "却也让他重拾了初学者的轻盈。"},
+        {"start_s": 69.834, "end_s": 73.367, "text": "缔造了皮克斯，更锻造出拯救苹果的系统。"}
+      ],
+      "emotion_note": "由低谷转向释然与微光，第三句沉稳上扬。",
+      "char_count": 43,
+      "chars_per_sec": 4.59
+    },
+    {
+      "id": "L14",
+      "segment": "C06",
+      "start_s": 75.966,
+      "end_s": 79.7,
+      "duration_s": 3.734,
+      "speaker_zh": "苹果副总裁",
+      "role_id": "apple_vp",
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "en_text": "Steve, we have 90 days of cash left and 40 products in the pipeline!",
+      "zh_text": "史蒂夫，现金只剩九十天，手里还有四十款产品！",
+      "sub_parts": [
+        {"start_s": 75.966, "end_s": 79.7, "text": "史蒂夫，现金只剩九十天，手里还有四十款产品！"}
+      ],
+      "emotion_note": "焦头烂额、语速紧凑。",
+      "char_count": 20,
+      "chars_per_sec": 5.36
+    },
+    {
+      "id": "L15",
+      "segment": "C06",
+      "start_s": 80.033,
+      "end_s": 84.033,
+      "duration_s": 4.0,
+      "speaker_zh": "42岁乔布斯",
+      "role_id": "jobs_mature",
+      "voice_ref": "zh_th_jobs_charisma.wav",
+      "en_text": "Stop. Four products. Everything else is gone.",
+      "zh_text": "停！只要四款。其余的全部砍掉。",
+      "sub_parts": [
+        {"start_s": 80.033, "end_s": 80.5, "text": "停！"},
+        {"start_s": 81.266, "end_s": 82.133, "text": "只要四款。"},
+        {"start_s": 82.833, "end_s": 84.033, "text": "其余的全部砍掉。"}
+      ],
+      "emotion_note": "乔榛权威男主短句压迫感。",
+      "char_count": 12,
+      "chars_per_sec": 3.0
+    },
+    {
+      "id": "L16",
+      "segment": "C06",
+      "start_s": 87.833,
+      "end_s": 89.666,
+      "duration_s": 1.833,
+      "speaker_zh": "42岁乔布斯",
+      "role_id": "jobs_mature",
+      "voice_ref": "zh_th_jobs_charisma.wav",
+      "en_text": "Let's build something people fall in love with.",
+      "zh_text": "让我们造出令人着迷的作品。",
+      "sub_parts": [
+        {"start_s": 87.833, "end_s": 89.666, "text": "让我们造出令人着迷的作品。"}
+      ],
+      "emotion_note": "温和却极具号召力的上译男主吟叹。",
+      "char_count": 12,
+      "chars_per_sec": 6.55
+    },
+    {
+      "id": "L17",
+      "segment": "C07",
+      "start_s": 92.267,
+      "end_s": 95.933,
+      "duration_s": 3.666,
+      "speaker_zh": "电信高管",
+      "role_id": "telecom_exec",
+      "voice_ref": "zh_dub_03_young_male.wav",
+      "en_text": "No keyboard? Just a sheet of glass?! Nobody is going to buy that!",
+      "zh_text": "没有键盘？就凭一块玻璃？！根本没人会买账的！",
+      "sub_parts": [
+        {"start_s": 92.267, "end_s": 94.3, "text": "没有键盘？就凭一块玻璃？！"},
+        {"start_s": 94.3, "end_s": 95.933, "text": "根本没人会买账的！"}
+      ],
+      "emotion_note": "不屑嘲讽、译制片反派腔。",
+      "char_count": 18,
+      "chars_per_sec": 4.91
+    },
+    {
+      "id": "L18",
+      "segment": "C07",
+      "start_s": 95.933,
+      "end_s": 104.4,
+      "duration_s": 8.467,
+      "speaker_zh": "52岁乔布斯",
+      "role_id": "jobs_mature",
+      "voice_ref": "zh_th_jobs_charisma.wav",
+      "en_text": "An iPod, a phone, and an internet communicator. Today, Apple is going to reinvent the phone.",
+      "zh_text": "一台 iPod，一部手机，一台互联网通讯器。今天，苹果将重新发明手机！",
+      "sub_parts": [
+        {"start_s": 95.933, "end_s": 100.433, "text": "一台 iPod，一部手机，一台互联网通讯器。"},
+        {"start_s": 100.733, "end_s": 104.4, "text": "今天，苹果将重新发明手机！"}
+      ],
+      "emotion_note": "华丽恢弘的舞台演说上译男主腔，重音落在“重新发明”。",
+      "char_count": 29,
+      "chars_per_sec": 3.43
+    },
+    {
+      "id": "L19",
+      "segment": "C08",
+      "start_s": 108.434,
+      "end_s": 110.767,
+      "duration_s": 2.333,
+      "speaker_zh": "关切的同事",
+      "role_id": "colleague",
+      "voice_ref": "zh_th_jobs_young.wav",
+      "en_text": "Steve, you've already changed the world. Please rest.",
+      "zh_text": "史蒂夫，你已经改变了世界，歇一歇吧。",
+      "sub_parts": [
+        {"start_s": 108.434, "end_s": 110.767, "text": "史蒂夫，你已经改变了世界，歇一歇吧。"}
+      ],
+      "emotion_note": "诚恳温柔的译制片关切语气。",
+      "char_count": 15,
+      "chars_per_sec": 6.43
+    },
+    {
+      "id": "L20",
+      "segment": "C08",
+      "start_s": 113.867,
+      "end_s": 119.567,
+      "duration_s": 5.7,
+      "speaker_zh": "55岁乔布斯",
+      "role_id": "jobs_mature",
+      "voice_ref": "zh_th_jobs_charisma.wav",
+      "en_text": "Remembering you're going to die is the best way I know to avoid the trap of thinking you have something to lose.",
+      "zh_text": "记住自己终将死去，就能避开患得患失的陷阱。",
+      "sub_parts": [
+        {"start_s": 113.867, "end_s": 119.567, "text": "记住自己终将死去，就能避开患得患失的陷阱。"}
+      ],
+      "emotion_note": "历经沧桑后的沉静独白，从容笃定。",
+      "char_count": 19,
+      "chars_per_sec": 3.33
+    },
+    {
+      "id": "L21",
+      "segment": "C09",
+      "start_s": 124.8,
+      "end_s": 128.666,
+      "duration_s": 3.866,
+      "speaker_zh": "雨中女哀悼者",
+      "role_id": "mourner_female",
+      "voice_ref": "zh_dub_06_mid_female.wav",
+      "en_text": "He never knew my name, yet everything I create sits on what he built.",
+      "zh_text": "他从未知道我的名字，可我创造的一切都源于他。",
+      "sub_parts": [
+        {"start_s": 124.8, "end_s": 128.666, "text": "他从未知道我的名字，可我创造的一切都源于他。"}
+      ],
+      "emotion_note": "棚录高清正剧译制女声，克制动容。",
+      "char_count": 20,
+      "chars_per_sec": 5.17
+    },
+    {
+      "id": "L22",
+      "segment": "C09",
+      "start_s": 129.433,
+      "end_s": 136.8,
+      "duration_s": 7.367,
+      "speaker_zh": "旁白",
+      "role_id": "narrator",
+      "voice_ref": "zh_dub_09_narrator.wav",
+      "en_text": "On October 5, 2011, Steve Jobs passed away at 56. The man who painted the back of the fence had finished his work.",
+      "zh_text": "2011年10月5日，乔布斯辞世，享年五十六岁。漆好栅栏背面的匠人，谢幕了。",
+      "sub_parts": [
+        {"start_s": 129.433, "end_s": 133.3, "text": "2011年10月5日，乔布斯辞世，享年五十六岁。"},
+        {"start_s": 134.033, "end_s": 136.8, "text": "漆好栅栏背面的匠人，谢幕了。"}
+      ],
+      "emotion_note": "年号日期吐字稳重清晰，末句轻缓致敬。",
+      "char_count": 33,
+      "chars_per_sec": 4.48
+    },
+    {
+      "id": "L23",
+      "segment": "C10",
+      "start_s": 139.4,
+      "end_s": 143.733,
+      "duration_s": 4.333,
+      "speaker_zh": "蒂姆·库克",
+      "role_id": "tim_cook",
+      "voice_ref": "zh_dub_07_elder_male.wav",
+      "en_text": "He never asked us to imitate him. He asked us to care that much.",
+      "zh_text": "他从未要求我们模仿他，他只愿我们同样倾注热爱。",
+      "sub_parts": [
+        {"start_s": 139.4, "end_s": 141.433, "text": "他从未要求我们模仿他，"},
+        {"start_s": 141.933, "end_s": 143.733, "text": "他只愿我们同样倾注热爱。"}
+      ],
+      "emotion_note": "敦厚深情、怀着敬意与使命感。",
+      "char_count": 21,
+      "chars_per_sec": 4.85
+    },
+    {
+      "id": "L24",
+      "segment": "C10",
+      "start_s": 144.667,
+      "end_s": 152.2,
+      "duration_s": 7.533,
+      "speaker_zh": "旁白",
+      "role_id": "narrator",
+      "voice_ref": "zh_dub_09_narrator.wav",
+      "en_text": "Technology will always move forward. Yet whenever someone refuses to settle for good enough, his spark is still alive.",
+      "zh_text": "科技永远奔涌向前。但只要仍有人不肯向平庸妥协，他的火种，便永远不会熄灭。",
+      "sub_parts": [
+        {"start_s": 144.667, "end_s": 146.667, "text": "科技永远奔涌向前。"},
+        {"start_s": 147.067, "end_s": 149.767, "text": "但只要仍有人不肯向平庸妥协，"},
+        {"start_s": 150.2, "end_s": 152.2, "text": "他的火种，便永远不会熄灭。"}
+      ],
+      "emotion_note": "开阔明亮的译制片经典收束。",
+      "char_count": 33,
+      "chars_per_sec": 4.38
+    }
+  ],
+  "archival_act7": {
+    "start_s": 152.2,
+    "end_s": 177.5,
+    "keep_original_audio": true,
+    "note": "保留 2005 年斯坦福大学毕业演讲真实原声与现场掌声，以及 Coldplay《Fix You》副歌渐起。",
+    "epilogue_subtitles": [
+      {
+        "start_s": 152.8,
+        "end_s": 159.8,
+        "en_text": "1955 — 2011 · Fifty-six years that reshaped how humanity creates and connects.",
+        "zh_text": "1955 — 2011 · 五十六载春秋，重塑人类创造与连接的方式。"
+      },
+      {
+        "start_s": 160.4,
+        "end_s": 167.8,
+        "en_text": "He painted the back of the fence — and taught the world to think different.",
+        "zh_text": "他打磨了栅栏的背面——也教会世界非同凡响。"
+      },
+      {
+        "start_s": 168.4,
+        "end_s": 176.867,
+        "en_text": "Stay Hungry. Stay Foolish. Thank you, Steve.",
+        "zh_text": "求知若饥，虚心若愚。谢谢你，史蒂夫。"
+      }
+    ]
+  },
+  "transition_cards_zh": [
+    {
+      "id": "TC_1985",
+      "after": "C03",
+      "duration_s": 1.1,
+      "primary": "— 1985 —",
+      "secondary": null,
+      "sfx": "boom"
+    },
+    {
+      "id": "TC_1997",
+      "after": "C05",
+      "duration_s": 1.4,
+      "primary": "非同凡响 · THINK DIFFERENT",
+      "secondary": "1997 · 距离破产仅剩九十天",
+      "sfx": "piano_hit"
+    },
+    {
+      "id": "TC_2011_MEMORIAL",
+      "after": "C08",
+      "duration_s": 2.0,
+      "primary": "史蒂夫·乔布斯",
+      "secondary": "2011年10月5日 于帕洛阿尔托安详辞世 · 享年56岁",
+      "footer": "1955 — 2011",
+      "sfx": "soft_bell"
+    }
+  ],
+  "overlays_zh": [
+    {"segment": "C01", "mode": "char_badge", "primary": "养父", "secondary": "保罗·乔布斯", "position": "top_left"},
+    {"segment": "C01", "mode": "era_tag", "primary": "1965", "secondary": "加州 · 山景城", "position": "bottom_left"},
+    {"segment": "C02", "mode": "char_badge", "primary": "联合创始人", "secondary": "史蒂夫·沃兹尼亚克", "position": "top_left"},
+    {"segment": "C02", "mode": "era_tag", "primary": "1976", "secondary": "洛斯阿尔托斯车库", "position": "bottom_left"},
+    {"segment": "C03", "mode": "era_tag", "primary": "1984 · 库比蒂诺", "secondary": "MACINTOSH 革命", "position": "top_left"},
+    {"segment": "C04", "mode": "era_tag", "primary": "1985", "secondary": "被迫离开苹果", "position": "bottom_left"},
+    {"segment": "C05", "mode": "chapter_title", "primary": "荒野蛰伏", "secondary": "NEXT 与皮克斯 · 1986–1996", "position": "center"},
+    {"segment": "C06", "mode": "era_tag", "primary": "1997", "secondary": "王者归来", "position": "bottom_left"},
+    {"segment": "C06", "mode": "char_badge", "primary": "首席设计官", "secondary": "乔纳森·艾维", "position": "top_right"},
+    {"segment": "C07", "mode": "era_tag", "primary": "2007年1月9日", "secondary": "旧金山 MACWORLD 发布会", "position": "bottom_left"},
+    {"segment": "C08", "mode": "era_tag", "primary": "2009 — 2011", "secondary": "加州 · 帕洛阿尔托", "position": "bottom_left"},
+    {"segment": "C09", "mode": "era_tag", "primary": "2011年10月5日", "secondary": "全球悼念", "position": "bottom_left"},
+    {"segment": "C10", "mode": "char_badge", "primary": "继任者", "secondary": "蒂姆·库克", "position": "top_left"}
+  ]
+}
